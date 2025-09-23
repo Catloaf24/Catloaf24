@@ -2,7 +2,6 @@
 - 👀 I’m interested in programming, gaming and kickboxing
 - 🌱 I’m currently studying for completing highschool
 - 💞️ I’m looking to collaborate on game- and software programming 
-- 📫 How to reach me: just DM me on Discord (Katzoffel)
 
 <!---
 Catloaf24/Catloaf24 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
